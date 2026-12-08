@@ -24,6 +24,12 @@
   figure: "Figure 1: corresponding virtual and physical chair layouts"
   crop: [480, 242, 847, 381]
 
+2026-aecv-event-refraction.png:
+  source: /assets/pdf/2026_AECV_EventBasedOcularRefractionTracking.pdf
+  page: 2
+  figure: "Figure 1(a) and (b): wavefront through the diffuser and simulated caustic difference"
+  crop: [194, 168, 551, 412]
+
 2026-ai-agent-field-study.png:
   source: /assets/pdf/2026_AIxVR_Longterm_AI_Agent_Tracking.pdf
   page: 4

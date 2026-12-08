@@ -7,7 +7,7 @@ subtitle: <i>Senior Research Scientist, <a href='https://lab.cluster.mu/en/'>Clu
 
 profile:
   align: right
-  image: prof_hiroi_sq.jpg
+  image: prof_hiroi_20261205.jpg
   image_circular: true # crops the image to make it circular
   more_info: 
 

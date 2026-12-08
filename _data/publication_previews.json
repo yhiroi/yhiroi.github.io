@@ -453,5 +453,12 @@
     "600": "/assets/img/publication_preview/thumbnails/2026-avatar-types-600.webp",
     "width": 600,
     "height": 600
+  },
+  "2026-aecv-event-refraction.png": {
+    "200": "/assets/img/publication_preview/thumbnails/2026-aecv-event-refraction-200.webp",
+    "400": "/assets/img/publication_preview/thumbnails/2026-aecv-event-refraction-400.webp",
+    "600": "/assets/img/publication_preview/thumbnails/2026-aecv-event-refraction-600.webp",
+    "width": 600,
+    "height": 410
   }
 }

@@ -8,7 +8,7 @@ middle_name:
 last_name: Hiroi
 email: y.hiroi@cluster.mu
 keywords: augmented reality, optical see-through head-mounted displays, realistic visual appearance reproduction, vision measurement and vision augmentation # add your own keywords or leave empty
-icon: prof_hiroi_sq.jpg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: prof_hiroi_20261205.ico # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://yhiroi.github.io # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root

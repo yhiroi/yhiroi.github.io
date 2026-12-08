@@ -8,6 +8,7 @@
       "en-us": "We develop embodied AI agents that converse with people and act within shared virtual spaces. By deploying them in live social VR environments, we study how people respond, how their behavior changes, and how relationships with agents develop over time."
     },
     "publications": [
+      "hiroi2026firstcontact",
       "kurai2026metaproxy",
       "hiroi2026aiagent",
       "yanagawa2025navigationpixie",
@@ -239,6 +240,7 @@
       "en-us": "We study optical methods for measuring the eye’s refraction and accommodation. By measuring wavefronts with compact optics, we explore how near-eye displays can adapt imagery to where the eye is focused."
     },
     "publications": [
+      "hiroi2026eventrefraction",
       "fujimoto2026realtimedwfs",
       "kaneko2021focusaware"
     ],
