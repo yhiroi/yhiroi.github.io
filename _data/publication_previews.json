@@ -460,5 +460,19 @@
     "600": "/assets/img/publication_preview/thumbnails/2026-aecv-event-refraction-600.webp",
     "width": 600,
     "height": 410
+  },
+  "2026-cone-opponent-amplitude.png": {
+    "200": "/assets/img/publication_preview/thumbnails/2026-cone-opponent-amplitude-200.webp",
+    "400": "/assets/img/publication_preview/thumbnails/2026-cone-opponent-amplitude-400.webp",
+    "600": "/assets/img/publication_preview/thumbnails/2026-cone-opponent-amplitude-600.webp",
+    "width": 600,
+    "height": 401
+  },
+  "2026-zozo-garment-tactile.png": {
+    "200": "/assets/img/publication_preview/thumbnails/2026-zozo-garment-tactile-200.webp",
+    "400": "/assets/img/publication_preview/thumbnails/2026-zozo-garment-tactile-400.webp",
+    "600": "/assets/img/publication_preview/thumbnails/2026-zozo-garment-tactile-600.webp",
+    "width": 600,
+    "height": 392
   }
 }

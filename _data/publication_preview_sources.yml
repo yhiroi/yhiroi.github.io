@@ -64,3 +64,15 @@
   source: /assets/pdf/2026_VRST_Poster_AvatarTypes_AuthorVersion.pdf
   page: 1
   figure: "Figure 1: human, demihuman, animal, and humanoid robot avatar examples"
+
+2026-cone-opponent-amplitude.png:
+  source: https://raw.githubusercontent.com/cluster-lab/color-vibration-amplitude-budget/main/tutorial.ipynb
+  figure: "Figure 10: red–green and tritan axes in chromaticity space"
+  notebook_cell: 37
+  notebook_output: 1
+  credit: "Hattori, Hiraki, Itoh and Hiroi (2026), Figure 10. https://doi.org/10.1364/OE.615597. CC BY 4.0, resized for preview. https://creativecommons.org/licenses/by/4.0/"
+
+2026-zozo-garment-tactile.png:
+  source: https://arxiv.org/html/2612.23763v1/fig02_system_configuration_17.png
+  figure: "Figure 2: robotic arm and sensor head for garment measurements"
+  credit: "Kitagishi, Eguchi, Hiroi and Hiraki (2026), Figure 2. https://arxiv.org/abs/2612.23763. CC BY 4.0, resized for preview. https://creativecommons.org/licenses/by/4.0/"

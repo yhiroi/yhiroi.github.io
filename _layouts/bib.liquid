@@ -37,6 +37,7 @@
         {% if entry.preview contains '://' %}
           <img class="preview publication-preview z-depth-1 rounded" src="{{ entry.preview }}" alt="{{ preview_alt }}" loading="lazy" decoding="async">
         {% elsif thumbnail %}
+          {% assign preview_credit = site.data.publication_preview_sources[entry.preview].credit %}
           {% assign original_preview = entry.preview | prepend: '/assets/img/publication_preview/' | relative_url | bust_file_cache %}
           <img
             class="preview publication-preview z-depth-1 rounded"
@@ -46,6 +47,7 @@
             width="{{ thumbnail.width }}"
             height="{{ thumbnail.height }}"
             alt="{{ preview_alt }}"
+            {% if preview_credit %}title="{{ preview_credit | escape }}"{% endif %}
             loading="lazy"
             decoding="async"
             data-zoomable
